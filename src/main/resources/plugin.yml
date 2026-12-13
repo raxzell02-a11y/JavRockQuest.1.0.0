@@ -1,0 +1,17 @@
+name: JavrockQuest
+version: 1.0.0
+main: id.my.javrocksmp.javrockquest.JavrockQuestPlugin
+api-version: '1.21'
+author: JavrockSMP
+description: Auto chat quests with automatic GUI gacha reward spin.
+
+commands:
+  jquest:
+    description: Manage JavrockQuest
+    usage: /<command> <reload|start|stop|status>
+    permission: javrockquest.admin
+
+permissions:
+  javrockquest.admin:
+    description: Admin access for JavrockQuest
+    default: op

@@ -1,0 +1,73 @@
+settings:
+  # Interval quest otomatis dalam detik (300 = 5 menit, 180 = 3 menit)
+  interval-seconds: 300
+  # Minimal player online agar quest otomatis muncul
+  min-players: 1
+  # Auto-start saat server nyala
+  auto-start: true
+  # Batas waktu quest aktif (detik), 0 = tanpa batas
+  timeout-seconds: 120
+  # True jika pesan jawaban pemenang disembunyikan dari chat umum
+  cancel-winning-chat: false
+
+messages:
+  prefix: "&b&lᴊᴀᴠʀᴏᴄᴋ ǫᴜᴇsᴛ &8» &f"
+  quest-start: "&aQuest baru! Jawab di chat: &e{question} &7(Hadiah: Gacha GUI)"
+  quest-timeout: "&cWaktu quest habis! Jawaban yang benar adalah &e{answer}&c."
+  winner-broadcast: "&a&l{player} &ftelah berhasil menebak quest &7(&e{answer}&7) &fdan sedang membuka &d&lGacha GUI&f!"
+  gacha-won: "&aSelamat! Kamu mendapatkan {reward_name}&a!"
+  no-permission: "&cKamu tidak punya izin."
+
+gui:
+  title: "&8&lᴍᴇɴɢɢᴀᴄᴀ ʀᴇᴡᴀʀᴅ ǫᴜᴇsᴛ..."
+  spin-ticks: 28
+  spin-period-ticks: 3
+  close-delay-ticks: 30
+
+# Bank soal (matematika & pertanyaan umum ringan)
+quests:
+  - question: "Berapa hasil dari 15 + 27?"
+    answers: ["42"]
+  - question: "Berapa hasil dari 12 x 8?"
+    answers: ["96"]
+  - question: "Berapa hasil dari 144 / 12?"
+    answers: ["12"]
+  - question: "Ibukota Indonesia sekarang adalah?"
+    answers: ["jakarta", "nusantara"]
+  - question: "Hewan apa yang bisa terbang dan keluar malam?"
+    answers: ["kelelawar", "bat"]
+  - question: "Warna campuran biru dan kuning?"
+    answers: ["hijau", "green"]
+
+# Atur semua reward gacha di sini (bisa tambah/edit/hapus)
+rewards:
+  money_small:
+    name: "&a$2,500"
+    material: EMERALD
+    weight: 35
+    commands:
+      - "eco give {player} 2500"
+  points_small:
+    name: "&b25 PlayerPoints"
+    material: DIAMOND
+    weight: 30
+    commands:
+      - "points give {player} 25"
+  gems_crate:
+    name: "&d100 Gems"
+    material: AMETHYST_SHARD
+    weight: 20
+    commands:
+      - "jrcredits add {player} 100"
+  key_rare:
+    name: "&61x Rare Key"
+    material: TRIPWIRE_HOOK
+    weight: 10
+    commands:
+      - "crate give {player} rare 1"
+  jackpot_rank_points:
+    name: "&c&lJACKPOT 250 PlayerPoints"
+    material: NETHER_STAR
+    weight: 5
+    commands:
+      - "points give {player} 250"
